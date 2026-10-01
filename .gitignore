@@ -1,0 +1,23 @@
+# Compiled executables
+bigint
+bigint.exe
+test_bigint
+test_bigint.exe
+
+# Object files
+*.o
+*.obj
+
+# Debug files
+*.dSYM/
+*.pdb
+
+# VS Code
+.vscode/
+
+# Other IDE files
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
